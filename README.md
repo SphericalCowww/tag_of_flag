@@ -52,7 +52,7 @@ The goal is simple: 2 players each control a quadruped that starts with a flag o
     - Allow insulation tapes, Kapton tapes, heat-shrink, wire wrappers, and zip ties. Other tape types are not allowed (let's skip duct tape, shall we? They are too strong)
     - Allow gripping material only on the feet
     - Considering the shielding dimension, the CAD cannot be built to be taller than the mounted flag-mount on the robot; no part should be covering or overlapping with the line of sight of the flat insert. The only exception will be the moving parts of the arm. Moreover, the opponent must be able to have a complete grasp of the flag from at least one direction of the robot
-    - The only exception with PLA would be the photosensitive resins directly from the SO-101 suppliers, which they could be relatively fragile 
+    - The only exception with PLA would be the photosensitive resins directly from the SO-101 suppliers, which could be relatively fragile 
   * Controlled by ROS2, but the gait, automation, and reinforcement learning stack are completely free to optimize
     - remember to set a unique ``ROS_DOMAIN_ID`` to avoid ROS control interference. 
       
@@ -124,7 +124,7 @@ Run the robot and use the following to check if the domain is properly set (defa
 
 ### Budget calculation
 
-The PLA parts, wires and soldering materials, bolts+nuts+washers, heat set inserts, glue, bearings, linkages/spacers/springs between bearings, insulation tapes, Kapton tapes, heat-shrinks, wire wrappers, zip ties, and gripping material on the feet are not included in the budget consideration. Adapter devices such as voltage converters, USB hubs, and BSMs are also not to be included.
+The PLA parts, wires and soldering materials, bolts+nuts+washers, heat set inserts, glue, bearings, linkages/spacers/springs between bearings, insulation tapes, Kapton tapes, heat-shrink, wire wrappers, zip ties, and gripping material on the feet are not included in the budget consideration. Adapter devices such as voltage converters, USB hubs, and BSMs are also not to be included.
 
 The remaining items are listed below using the euro as a reference, but standardized so they are not influenced by the actual price. The maximum budget is 1000 points. The following is the list to be expanded,
 
