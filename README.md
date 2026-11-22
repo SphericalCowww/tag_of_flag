@@ -151,9 +151,10 @@ There is no budget limit for controllers, but only the following are allowed for
   * A smartphone
   * A keyboard
   * A mouse
-  * A laptop
+  * A laptop 
   * A monitor, but bring one that can be easily carried
-  * No desktops are allowed
+  * No desktop computers
+  * No dedicated GPUs or external GPU accelerators are allowed for computation during a game, including those installed in laptops. Integrated GPUs are allowed
 
 Watch out for interference in general, especially with Bluetooth
 
