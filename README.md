@@ -53,8 +53,7 @@ The goal is simple: 2 players each control a quadruped that starts with a flag o
     - Allow gripping material only on the feet
     - Considering the shielding dimension, the CAD cannot be built to be taller than the mounted flag-mount on the robot; no part should be covering or overlapping with the line of sight of the flat insert. The only exception will be the moving parts of the arm. Moreover, the opponent must be able to have a complete grasp of the flag from at least one direction of the robot
     - The only exception with PLA would be the photosensitive resins directly from the SO-101 suppliers, which could be relatively fragile 
-  * Controlled by ROS2 (Robot Operating System 2) and/or [LeRobot](https://github.com/huggingface/lerobot), but the gait, automation, and reinforcement learning stack are completely free to optimize
-    - remember to set a unique ``ROS_DOMAIN_ID`` to avoid ROS control interference. 
+  * Control software is completely unrestricted, including the operating system, software framework, gait generation, teleoperation, automation, and reinforcement learning methods
       
 Run the robot and use the following to check if the domain is properly set (default is SUBNET, which connects all local network):
 
@@ -76,6 +75,7 @@ Run the robot and use the following to check if the domain is properly set (defa
 #### Recommendations
 
   * Standard ``N = 3`` and ``M = 6``, or a 12-DOF quadruped with a 6-DOF arm such as the SO-101 follower
+  * ROS 2 (Robot Operating System 2) and/or [LeRobot](https://github.com/huggingface/lerobot) are highly recommended for easier integration with existing robotics hardware and software
   * Raspberry Pi 5 running Ubuntu 24.04 and ROS 2 Jazzy as the reference platform
   * The robots are meant to be controlled by one or two human operators with a remote controller and an SO-101 leader arm. However, complete automation is also welcome
   * The rubber on the feet is really not necessary given the grip on the arena
