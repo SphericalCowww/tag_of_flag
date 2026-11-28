@@ -57,13 +57,13 @@ The goal is simple: 2 players each control a quadruped that starts with a flag o
     - The only exception with PLA would be the photosensitive resins directly from the SO-101 suppliers, which could be relatively fragile 
   * Control software is completely unrestricted, including the operating system, software framework, gait generation, teleoperation, automation, and reinforcement learning methods
       
-Run the robot and use the following to check if the domain is properly set (default is SUBNET, which connects all local network):
+Run the robot and use the following to check if the domain is properly set (default is SUBNET, which connects all local networks):
 
     sudo cat /proc/$(pgrep -f '/joy/joy_node' | head -n 1)/environ | tr '\0' '\n' | grep -E 'ROS_DOMAIN_ID|ROS_AUTOMATIC_DISCOVERY_RANGE'
 
   * Sensors such as IMU, camera, and LIDAR are all allowed up to the budget, but watch out for potential damages
   * The electronic boards must be covered by PLA protection at least from the top
-  * Let's avoid custom PCBs, as the budget is difficult to judge
+  * Let's avoid custom PCBs, shall we, as the budget is difficult to judge. The power systems/voltage converters can be custom without adding to the budget
   * No wheels by default
   * No projectiles
 
