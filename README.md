@@ -20,13 +20,6 @@ The following are suggested rules to have as a starting point.
 
 The goal is simple: 2 players each control a quadruped that starts with a flag on its back. The player wins when the opponent's flag leaves the flag-mount in any way or when the opponent exits the arena
 
-### Safety
-
-   * **Fire safety**: Please bring a bucket of sand and a long barbecue tong in case the lithium batteries catch on fire. Preferably with a fire blanket as well; drag the robot on the blanket with the tong if needed
-   * Disabling servo stall shutdown is NOT allowed
-   * The batteries should be equipped with a battery management system (BMS), check the commercial specification
-   * Even if running a Raspberry Pi, please secure its access, especially when connected to a shared network. Using the smartphone's mobile hotspot may be a better option if the cellular signal is strong enough, as it provides a more isolated network environment, reduces exposure to other devices, and may help minimize network interference.
-
 ### Arena/flag
 
   * Arena: a 1.5 m x 2 m picnic blanket (for example, [Amazon](https://www.amazon.de/Blanket-Waterproof-Portable-Sandproof-Insulated/dp/B0BZFPB2CX)). The robot exits the arena if one foot lands outside the arena
@@ -159,6 +152,13 @@ There is no budget limit for controllers, but only the following are allowed for
   * No dedicated GPUs or external GPU accelerators are allowed for computation during a game, including those installed in laptops. Integrated GPUs are allowed
 
 Watch out for interference in general, especially with Bluetooth
+
+### Safety
+
+   * Fire safety: Please bring a bucket of sand and a long barbecue tong in case the lithium batteries catch on fire. Preferably with a fire blanket as well; drag the robot on the blanket with the tong if needed
+   * Disabling servo stall shutdown is NOT allowed
+   * The batteries should be equipped with a battery management system (BMS), check the commercial specification
+   * Even if running a Raspberry Pi, please secure its access, especially when connected to a shared network. Using the smartphone's mobile hotspot may be a better option if the cellular signal is strong enough, as it provides a more isolated network environment, reduces exposure to other devices, and may help minimize network interference.
 
 ## V0 team game extension prospect
 
