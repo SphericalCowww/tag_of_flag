@@ -2,15 +2,13 @@
 
 <img src="https://github.com/SphericalCowww/tag_of_flag/blob/main/demo261107.png" height="300">
 
-Proposing Tag of Flag (ToF) as a game with quadrupeds carrying an arm. The goal is to capture the flag on the back of the opponent's quadruped.
+Proposing Tag of Flag (ToF) as a game challenge with quadrupeds carrying an arm. The goal is to capture the flag from the back of the opponent's quadruped.
 
-With the recent CD-07B update ([GitHub](https://github.com/SphericalCowww/CubicDoggo_07B)) suggesting a low-budget 12-DOF quadruped can carry more than 1 kg of payload, and a recent ROS2 Jazzy implementation ([GitHub](https://github.com/adoodevv/so101_ros2)) of the SO-101 arm of roughly 700g ([HuggingFace](https://huggingface.co/docs/lerobot/en/so101)), I think this make the following game challenge possible. 
-
-In developing winning strategies, this game could reinforce multiple engineering disciplines that benefit the robotics community. I believe this game has the potential to be **an educational experience with a spectacular competitive challenge, as well as a long-term open research platform with a worthwhile common goal.** The goal, for instance, could be to train a reinforcement learning (RL) agent to compete against a human operator and learn to win at ToF; perhaps it's like AlphaStar for StarCraft II, but with physical constraints.
+In developing winning strategies, this game could foster multiple engineering disciplines that benefit the robotics community. I believe this game has the potential to be **an educational experience with a spectacular competitive challenge, as well as a long-term open research platform with a worthwhile common goal.** The goal, for instance, could be to train a reinforcement learning (RL) agent to compete against human operators and learn to win at ToF. My long-term hope is for it to eventually develop into something resembling AlphaGo or AlphaStar, but with the added challenge of physical constraints.
 
 Here is a link to the [subreddit](https://www.reddit.com/r/TagofFlag/) that was created.
 
-The following are suggested rules to have as a starting point.
+The following rules are suggested as a starting point. The details are only intended to minimize exceptions and keep the games fun and fair.
 
 ## V0 Rules
 
@@ -28,7 +26,7 @@ The goal is simple: 2 players each control a quadruped that starts with a flag o
   * Rest stance: the default robot stance when the robot is just turned on without touching the controllers
   * Height baseline: the top of the battery
   * Flag standard: a 38 cm tall survey flag, with a pole diameter of 1.5 mm (for example, [Amazon](https://www.amazon.de/Assembly-writeable-landscaping-weatherproof-measuring/dp/B0BGSCJXCQ)). The pole is typically a flexible metal rod, which prevents excessive drag on the robot and damage to the flag mount. Probably best to get from a referee if available because the pole could be a bit bent, or remember to bring a pair of pliers to bend it back
-  * Flag-mount standard: The flag mount should be made of PLA but can have any shape, provided that it incorporates a blind cylindrical clearance hole with an internal diameter of at least 6 mm and a depth of no more than 40 mm. The 1.5-mm diameter flag pole should be loosely inserted into this clearance hole without clamping or fastening. No solid structure should extend above the top of the clearance. 
+  * Flag-mount standard: The flag mount should be made of PLA but can have any shape, provided that it incorporates a blind cylindrical clearance hole with an internal diameter of at least 3 mm and a depth of no more than 30 mm. The 1.5-mm-diameter flag pole should be loosely inserted into this clearance hole without clamping or fastening. No solid structure should extend above the top of the clearance. 
   * Flag-mount position: The top of the clearance hole should be no more than 160 mm above the height baseline. The center of the clearance should be no more than 80 mm horizontally from the arm's base servo. The clearance-hole axis must point vertically upward in the rest stance. The flag-mount should be stationary relative to the robot body. Only one flag-mount is allowed to be mounted on the robot at a time, and it cannot change position upon seeing the opponent's robot
   * Please bring spare flag-mounts. Don't want broken flag-mounts for disqualification
 
@@ -100,11 +98,11 @@ Run the robot and use the following to check if the domain is properly set (defa
 
 #### Specification References
 
-  * ([CD-07B](https://github.com/SphericalCowww/CubicDoggo_07B)) is around 30 cm wide and 40 cm long, with the baseline height at 5.5 cm in rest stance and at 14 cm in standing stance
-  * The payload of the legged robot is more than 1 kg (tested without the arm: [Reddit](https://www.reddit.com/r/robotics/comments/1xh34ti/cubic_doggo_update_wouf_walking_with_1kg_22lb/))
-  * The endurance of the battery can likely last more than 30 min (tested without the arm: [Reddit](https://www.reddit.com/r/robotics/comments/1xkmeok/cubic_doggo_test_woufs_spooky_endorance_test/))
-  * The arm can be extended relatively stably in the horizontal direction while the robot is walking (tested with unpowered arm, extended by human hand: [Reddit](https://www.reddit.com/r/robotics/comments/1xoc79f/cubic_doggo_test_wouf_walks_along_wholly/))
+  * The [CD-14A](https://github.com/SphericalCowww/CubicDoggo_14A) reference robot is around 30 cm wide and 40 cm long, with the baseline height at 5.5 cm in rest stance and at 14 cm in standing stance
+  * The payload of the legged robot is more than 1 kg (tested without the arm: [Reddit](https://www.reddit.com/r/robotics/comments/1xh34ti/cubic_doggo_update_wouf_walking_with_1kg_22lb/)), with the SO-101 follower being roughly 700 g
+  * The endurance of the battery 
   * The flag on the pole is actually rather stable; it likely needs the opponent robot's gripper to lock onto the pole, then pull or swipe to the side to remove (tested without opponent: [Reddit](https://www.reddit.com/r/ROS/comments/1xr150k/tag_of_flag_the_concept_demo/)). In other words, losing the flag by walking is unlikely, but it can be lost by the robot toppling over or being knocked off by the player's own arm
+  * The first-ever arm-to-arm leg-to-leg match has been played ([Reddit](https://www.reddit.com/r/TagofFlag/comments/1yeaa20/the_firstever_match_261204_of_tag_of_flag/)). The game continued after becoming a close-quarters wrestling match before the winner was decided, which shows that the winning condition is well-defined.
 
 ### Potential tactics
 
@@ -155,12 +153,12 @@ Watch out for interference in general, especially with Bluetooth
 
 ### Safety
 
-   * Fire safety: Please bring a bucket of sand and a long barbecue tong in case the lithium batteries catch on fire. Preferably with a fire blanket as well; drag the robot on the blanket with the tong if needed
-   * Disabling servo stall shutdown is NOT allowed
    * The batteries should be equipped with a battery management system (BMS), check the commercial specification
+   * Disabling servo stall shutdown is NOT allowed
+   * Recommend bringing a bucket of sand and a long barbecue tong in case the lithium batteries catch on fire. Preferably with a fire blanket as well; drag the robot on the blanket with the tong if needed
    * Even if running a Raspberry Pi, please secure its access, especially when connected to a shared network. Using the smartphone's mobile hotspot may be a better option if the cellular signal is strong enough, as it provides a more isolated network environment, reduces exposure to other devices, and may help minimize network interference.
 
-## V0 team game extension prospect
+## V0 Tag of Flag: Team Expansion, prospect
 
   * A team of 4. As an exception, each team can potentially host a single ace unit that is allowed to have wheels
     - Ace must be a 4x4 DOF quadruped with the same required ST3215 servos. Yes, the wheels also have to use ST3215 to not give it too much of an advantage and also not just a cart robot
@@ -168,9 +166,13 @@ Watch out for interference in general, especially with Bluetooth
     - Free of initial positioning on your side of the arena. Sequential placement with a coin flip to decide who goes first, and the ace is placed first
     - Each robot carries a flag, and the robot with its flag taken continues to be active on the field, but the robot exiting the arena is eliminated
     - Up to 10 min game; the game ends with one team losing all flags. The team with the most flags left wins
-    - Can be played under different terrains
+    - Can be played on different terrains
   * Perhaps allow multi-robot coordination codes
   * Perhaps allow CAD linkage between robots
+
+## V0 Tag of Flag: Roborush League
+
+The league plays the same flag-capturing game, but with wheeled robots. The aim is to push the budget to the 100 EUR level, but a cheaper miniature arm may be difficult. 
 
 ## References:
 
