@@ -30,6 +30,10 @@ The goal is simple: 2 players each control a quadruped that starts with a flag o
   * Flag-mount position: The top of the clearance hole should be no more than 160 mm above the height baseline. The center of the clearance should be no more than 80 mm horizontally from the arm's base servo. The clearance-hole axis must point vertically upward in the rest stance. The flag-mount should be stationary relative to the robot body. Only one flag-mount is allowed to be mounted on the robot at a time, and it cannot change position upon seeing the opponent's robot
   * Please bring spare flag-mounts. Don't want broken flag-mounts for disqualification
 
+The following are flag mount examples with the cross-section showing the blind cylindrical clearance hole; other parts of the design are unrestricted:
+
+<img src="https://github.com/SphericalCowww/tag_of_flag/blob/main/flagMountRef_CAD.png" height="200"> <img src="https://github.com/SphericalCowww/tag_of_flag/blob/main/flagMountRef_photo.png" height="250">
+
 ### Robot requirements
 
   * 4x``N``-DOF quadruped with 1x``M``-DOF arm (DOF: degree of freedom) using ST-3215 servos (including the servo horns). The ``N`` and ``M`` can be any numbers, but the budget should be controlled to < 1000 EUR. See the "Budget calculation" section for details. 
