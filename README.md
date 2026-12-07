@@ -97,20 +97,20 @@ Run the robot and use the following to check if the domain is properly set (defa
     - If the controllers lose control, can call to pause the game to judge whether to continue or not
     - The pause can be resumed by going back to the starting position without restarting the timer. In a refereed game, repeated false pauses could introduce a 5-second delayed-start penalty determined by the referee
     - If both sides agree, like if both sides have PLA parts break and servos stall, the game can be called to reset before 5 min, including resetting the timer
-    - If after 5 min and no side wins, the game resets. Can restart robot and/or fix broken PLA parts in between
-    - A best of 5 as standard. During the full duration of these games, the battery cannot be recharged. For extended draws, the side whose battery runs out first, such that the controller communication is lost, loses
+    - If after 5 min no side wins, the game resets. Can restart robot and/or fix broken PLA parts in between
+    - A best-of-5 as standard. During the full duration of these games, the battery cannot be recharged. For extended draws, the side whose battery runs out first, such that the controller communication is lost, loses
 
 #### Specification References
 
   * The [CD-14A](https://github.com/SphericalCowww/CubicDoggo_14A) reference robot is around 30 cm wide and 40 cm long, with the baseline height at 5.5 cm in rest stance and at 14 cm in standing stance
   * The payload of the legged robot is more than 1 kg (tested without the arm: [Reddit](https://www.reddit.com/r/robotics/comments/1xh34ti/cubic_doggo_update_wouf_walking_with_1kg_22lb/)), with the SO-101 follower being roughly 700 g
-  * The endurance of the battery 
+  * The endurance of the battery can last for almost 2 hours in a normal walking gait with the arm extended ([YouTube](https://www.youtube.com/watch?v=vi6JhLjWNY8)), so the battery constraint is likely not relevant
   * The flag on the pole is actually rather stable; it likely needs the opponent robot's gripper to lock onto the pole, then pull or swipe to the side to remove (tested without opponent: [Reddit](https://www.reddit.com/r/ROS/comments/1xr150k/tag_of_flag_the_concept_demo/)). In other words, losing the flag by walking is unlikely, but it can be lost by the robot toppling over or being knocked off by the player's own arm
   * The first-ever arm-to-arm leg-to-leg match has been played ([Reddit](https://www.reddit.com/r/TagofFlag/comments/1yeaa20/the_firstever_match_261204_of_tag_of_flag/)). The game continued after becoming a close-quarters wrestling match before the winner was decided, which shows that the winning condition is well-defined.
 
 ### Potential tactics
 
-  * Overarm space: the gripper positioned above the opponent's gripper has a distinct advantage of having direct line of sight to the flag (because the flag is 38 cm tall), while the gripper underneath is blocked by the opponent robot's body and the trunk of the arm. However, over-extension can result in a large lever and risk toppling the player's own robot over (it has to be very far extended to topple by the player's own control, but can potentially be induced by the opponent's arm, though likely an uncommon event). The meta could revolve around poking to contest the overarm space with as little extension as possible and then rushing in to capture the flag, which forces the opponent to react
+  * Overarm space: the gripper positioned above the opponent's gripper has a distinct advantage of having a direct line of sight to the flag (because the flag is 38 cm tall), while the gripper underneath is blocked by the opponent robot's body and the trunk of the arm. However, over-extension can result in a large lever and risk toppling the player's own robot over (it has to be very far extended to be toppled by the player's own control, but can potentially be induced by the opponent's arm, though likely an uncommon event). The meta could revolve around poking to contest the overarm space with as little extension as possible and then rushing in to capture the flag, which forces the opponent to react
   * Use PLA shielding to protect the flag, but note that the vertical height cannot be taller than the flag-mount
   * Use a specially shaped PLA arm/gripper, like a crescent-shaped arm
   * Control better manually to bypass the opponent's arm, made possible if the gait is effectively written
