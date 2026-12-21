@@ -1,6 +1,6 @@
 # Tag of Flag 機甲奪旗賽
 
-<img src="https://github.com/SphericalCowww/tag_of_flag/blob/main/demo_main.jpeg" height="400">
+<img src="https://github.com/SphericalCowww/tag_of_flag/blob/main/demo_main.png" height="400">
 
 Proposing Tag of Flag (ToF) as a game challenge with quadrupeds carrying an arm. The goal is to capture the flag from the back of the opponent's quadruped.
 
@@ -108,10 +108,11 @@ Run the robot and use the following to check if the domain is properly set (defa
   * The endurance of the battery can last for almost 2 hours in a normal walking gait with the arm extended ([YouTube](https://www.youtube.com/watch?v=vi6JhLjWNY8)), so the battery constraint is likely not relevant
   * The flag on the pole is actually rather stable; it likely needs the opponent robot's gripper to lock onto the pole, then pull or swipe to the side to remove (tested without opponent: [Reddit](https://www.reddit.com/r/ROS/comments/1xr150k/tag_of_flag_the_concept_demo/)). In other words, losing the flag by walking is unlikely, but it can be lost by the robot toppling over or being knocked off by the player's own arm
   * The first-ever arm-to-arm leg-to-leg match has been played ([Reddit](https://www.reddit.com/r/TagofFlag/comments/1yeaa20/the_firstever_match_261204_of_tag_of_flag/)). The game continued after becoming a close-quarters wrestling match before the winner was decided, which shows that the winning condition is well-defined.
+  * The first few best-of-5 matches [Youtube](https://www.youtube.com/shorts/0sw7cyot6dc) and [Youtube](https://www.youtube.com/watch?v=ZHz85HEtqww). While the players are still getting used to the controls, the games already demonstrate a variety of ways to win, suggesting that different strategies may emerge over time
 
 ### Potential tactics
 
-  * Overarm space: the gripper positioned above the opponent's gripper has a distinct advantage of having a direct line of sight to the flag (because the flag is 38 cm tall), while the gripper underneath is blocked by the opponent robot's body and the trunk of the arm. However, over-extension can result in a large lever and risk toppling the player's own robot over (it has to be very far extended to be toppled by the player's own control, but can potentially be induced by the opponent's arm, though likely an uncommon event). The meta could revolve around poking to contest the overarm space with as little extension as possible and then rushing in to capture the flag, which forces the opponent to react
+  * ~~Overarm space: the gripper positioned above the opponent's gripper has a distinct advantage of having a direct line of sight to the flag (because the flag is 38 cm tall), while the gripper underneath is blocked by the opponent robot's body and the trunk of the arm. However, over-extension can result in a large lever and risk toppling the player's own robot over (it has to be very far extended to be toppled by the player's own control, but can potentially be induced by the opponent's arm, though likely an uncommon event). The meta could revolve around poking to contest the overarm space with as little extension as possible and then rushing in to capture the flag, which forces the opponent to react~~ Turns out the arms are sufficiently strong to prevent the full extension of the opponent's arm for the line-of-sight advantage to work
   * Use PLA shielding to protect the flag, but note that the vertical height cannot be taller than the flag-mount
   * Use a specially shaped PLA arm/gripper, like a crescent-shaped arm
   * Control better manually to bypass the opponent's arm, made possible if the gait is effectively written
