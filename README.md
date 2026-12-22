@@ -108,7 +108,7 @@ Run the robot and use the following to check if the domain is properly set (defa
   * The endurance of the battery can last for almost 2 hours in a normal walking gait with the arm extended ([YouTube](https://www.youtube.com/watch?v=vi6JhLjWNY8)), so the battery constraint is likely not relevant
   * The flag on the pole is actually rather stable; it likely needs the opponent robot's gripper to lock onto the pole, then pull or swipe to the side to remove (tested without opponent: [Reddit](https://www.reddit.com/r/ROS/comments/1xr150k/tag_of_flag_the_concept_demo/)). In other words, losing the flag by walking is unlikely, but it can be lost by the robot toppling over or being knocked off by the player's own arm
   * The first-ever arm-to-arm leg-to-leg match has been played ([Reddit](https://www.reddit.com/r/TagofFlag/comments/1yeaa20/the_firstever_match_261204_of_tag_of_flag/)). The game continued after becoming a close-quarters wrestling match before the winner was decided, which shows that the winning condition is well-defined.
-  * The first few best-of-5 matches [Youtube](https://www.youtube.com/shorts/0sw7cyot6dc) and [Youtube](https://www.youtube.com/watch?v=ZHz85HEtqww). While the players are still getting used to the controls, the games already demonstrate a variety of ways to win, suggesting that different strategies may emerge over time
+  * The first few best-of-5 matches [Youtube](https://www.youtube.com/shorts/0sw7cyot6dc) and [Youtube](https://www.youtube.com/watch?v=ZHz85HEtqww). Despite casual play, the games already demonstrate a variety of ways to win, suggesting that different strategies may emerge over time
 
 ### Potential tactics
 
