@@ -170,7 +170,8 @@ Watch out for interference in general, especially with Bluetooth
     - The Engineer unit must be a quadruped with the same required ST3215 servos, even for the wheels (so at least 4x2 DOF). It cannot capture opponents' flags, but it is still allowed to pick up fallen flags and remount them for ally robots. Each robot can only carry at most 1 flag, including the Engineer unit itself
     - A 2 m x 2 m arena [Amazon](https://www.amazon.de/Amazon-Basics-Picnic-Blanket-Waterproof/dp/B07WGHKR2S), potentially need a bigger one
     - Free of initial positioning on your side of the arena. Sequential placement with a coin flip to decide who goes first
-    - Each robot carries 1 flag, and the robot with its flag taken continues to be active on the field. However, the robot exiting the arena is eliminated, and if it's carrying a flag, the flag is counted as lost
+    - Each robot carries 1 flag, and the robot with its flag taken continues to be active on the field. However, the robot exiting the arena is eliminated (if it's carrying a flag, the flag is counted as lost)
+    - The Engineer unit whose arm touches the opponent's flag or causes the opponent to arm will receive a 1 min pause penalty. If the Engineer unit captures the opponent's flag, the opposing team can call for a pause, and the Engineer unit will be treated as eliminated (if it's carrying a flag, the flag is counted as lost)
     - Up to 10 min game; the game ends with one team losing all flags. The team with the most flags left wins. The difference in flag count after the match can be used to apply the Swiss format
     - Can be played on different terrains
   * Perhaps allow multi-robot coordination codes
