@@ -23,11 +23,11 @@ The goal is simple: 2 players each control a quadruped that starts with a flag o
   * Arena: a 1.5 m x 2 m picnic blanket (for example, [Amazon](https://www.amazon.de/Blanket-Waterproof-Portable-Sandproof-Insulated/dp/B0BZFPB2CX)). The robot exits the arena if one foot lands outside the arena
   * Starting position: long, opposite ends of the arena facing each other
   * Front direction: the direction that faces the opponent in the starting position
-  * Rest stance: the default robot stance when the robot is just turned on without touching the controllers
+  * Resting stance: the default robot stance when the robot is just turned on without touching the controllers
   * Height baseline: the top of the battery
   * Flag standard: a 38 cm tall survey flag, with a pole diameter of 1.5 mm (for example, [Amazon](https://www.amazon.de/Assembly-writeable-landscaping-weatherproof-measuring/dp/B0BGSCJXCQ)). The pole is typically a flexible metal rod, which prevents excessive drag on the robot and damage to the flag mount. Probably best to get from a referee if available because the pole could be a bit bent, or remember to bring a pair of pliers to bend it back
   * Flag-mount standard: The flag mount should be made of PLA but can have any shape, provided that it incorporates a blind cylindrical clearance hole with an internal diameter of at least 3 mm and a depth of no more than 30 mm. The 1.5-mm-diameter flag pole should be loosely inserted into this clearance hole without clamping or fastening. No solid structure should extend above the top of the clearance. 
-  * Flag-mount position: The top of the clearance hole should be no more than 160 mm above the height baseline. The center of the clearance should be no more than 80 mm horizontally from the arm's base servo. The clearance-hole axis must point vertically upward in the rest stance. The flag-mount should be stationary relative to the robot body. Only one flag-mount is allowed to be mounted on the robot at a time, and it cannot change position upon seeing the opponent's robot
+  * Flag-mount position: The top of the clearance hole should be no more than 160 mm above the height baseline. The center of the clearance should be no more than 80 mm horizontally from the arm's base servo. The clearance-hole axis must point vertically upward in the resting stance. The flag-mount should be stationary relative to the robot body. Only one flag-mount is allowed to be mounted on the robot at a time, and it cannot change position upon seeing the opponent's robot
   * Please bring spare flag-mounts. Don't want broken flag-mounts for disqualification
 
 The following are flag mount examples with the cross-section showing the blind cylindrical clearance hole; other parts of the design are unrestricted:
@@ -102,7 +102,7 @@ Run the robot and use the following to check if the domain is properly set (defa
 
 #### Specification References
 
-  * The [CD-14A](https://github.com/SphericalCowww/CubicDoggo_14A) reference robot is around 30 cm wide and 40 cm long, with the baseline height at 5.5 cm in rest stance and at 14 cm in standing stance
+  * The [CD-14A](https://github.com/SphericalCowww/CubicDoggo_14A) reference robot is around 30 cm wide and 40 cm long, with the baseline height at 5.5 cm in resting stance and at 14 cm in standing stance
   * The payload of the legged robot is more than 1 kg (tested without the arm: [Reddit](https://www.reddit.com/r/robotics/comments/1xh34ti/cubic_doggo_update_wouf_walking_with_1kg_22lb/)), with the SO-101 follower being roughly 700 g
   * The ST3215 arms are sufficiently strong to perform fall recovery ([YouTube](https://www.youtube.com/watch?v=7jL_RsCp8SE)), so toppling over does not automatically lose the game as long as the flag stays inside the flag mount
   * The endurance of the battery can last for almost 2 hours in a normal walking gait with the arm extended ([YouTube](https://www.youtube.com/watch?v=vi6JhLjWNY8)), so the battery constraint is likely not relevant
@@ -166,12 +166,12 @@ Watch out for interference in general, especially with Bluetooth
 
 ## V0 Tag of Flag: Team Expansion, prospect
 
-  * A team of 4. As an exception, each team can, but is not required to, host a single Engineer unit that is allowed to have wheels
-    - The Engineer unit must be a quadruped with the same required ST3215 servos, even for the wheels (so at least 4x2 DOF). It cannot capture opponents' flags, but it is still allowed to pick up fallen flags and remount them for ally robots. Each robot can only carry at most 1 flag, including the Engineer unit itself
+  * A team of 4. As an exception, each team can, but is not required to, field a single Engineer unit that is allowed to have wheels
+    - The Engineer unit must be a quadruped with the same required ST3215 servos, even for the wheels (so at least 4 x 2 DOF for legs). It cannot capture opponents' flags, but it is still allowed to pick up fallen flags and remount them for the allied robots or itself. Each robot can only carry at most 1 flag, including the Engineer unit itself. Any flag can be recovered, from the ally or the opponent. Do note that fallen flags may have bent poles, so may need to choose wisely which flags to attempt to recover
     - A 2 m x 2 m arena [Amazon](https://www.amazon.de/Amazon-Basics-Picnic-Blanket-Waterproof/dp/B07WGHKR2S), potentially need a bigger one
-    - Free of initial positioning on your side of the arena. Sequential placement with a coin flip to decide who goes first
+    - Free initial positioning on your side of the arena. Sequential placement with a coin flip to decide who goes first
     - Each robot carries 1 flag, and the robot with its flag taken continues to be active on the field. However, the robot exiting the arena is eliminated (if it's carrying a flag, the flag is counted as lost)
-    - The Engineer unit whose arm touches the opponent's flag or causes the opponent to arm will receive a 1 min pause penalty. If the Engineer unit captures the opponent's flag, the opposing team can call for a pause, and the Engineer unit will be treated as eliminated (if it's carrying a flag, the flag is counted as lost)
+    - If the Engineer unit's arm touches an opponent's mounted flag or the arm causes an opponent's robot to topple over, it receives a 1-min pause penalty. During this penalty, the Engineer must remain in a resting stance at its current location. If the Engineer unit captures an opponent's flag, the opposing team may call for a pause, and the Engineer unit is then considered eliminated (if it's carrying a flag, the flag is counted as lost)
     - Up to 10 min game; the game ends with one team losing all flags. The team with the most flags left wins. The difference in flag count after the match can be used to apply the Swiss format
     - Can be played on different terrains
   * Perhaps allow multi-robot coordination codes
