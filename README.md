@@ -166,14 +166,16 @@ Watch out for interference in general, especially with Bluetooth
 
 ## V0 Tag of Flag: Team Expansion, prospect
 
-  * A team of 4. As an exception, each team can, but is not required to, field a single Engineer unit that is allowed to have wheels
-    - The Engineer unit must be a quadruped with the same required ST3215 servos, even for the wheels (so at least 4 x 2 DOF for legs). It cannot capture opponents' flags, but it is still allowed to pick up fallen flags and remount them for the allied robots or itself. Each robot can only carry at most 1 flag, including the Engineer unit itself. Any flag can be recovered, from the ally or the opponent. Do note that fallen flags may have bent poles, so may need to choose wisely which flags to attempt to recover
-    - A 2 m x 2 m arena [Amazon](https://www.amazon.de/Amazon-Basics-Picnic-Blanket-Waterproof/dp/B07WGHKR2S), potentially need a bigger one
-    - Free initial positioning on your side of the arena. Sequential placement with a coin flip to decide who goes first
-    - Each robot carries 1 flag, and the robot with its flag taken continues to be active on the field. However, the robot exiting the arena is eliminated (if it's carrying a flag, the flag is counted as lost)
-    - If the Engineer unit's arm touches an opponent's mounted flag or the arm causes an opponent's robot to topple over, it receives a 1-min pause penalty. During this penalty, the Engineer must remain in a resting stance at its current location. If the Engineer unit captures an opponent's flag, the opposing team may call for a pause, and the Engineer unit is then considered eliminated (if it's carrying a flag, the flag is counted as lost)
-    - Up to 10 min game; the game ends with one team losing all flags. The team with the most flags left wins. The difference in flag count after the match can be used to apply the Swiss format
-    - Can be played on different terrains
+  * Each team consists of 4 units, which may include Engineer units that are permitted to have wheels:
+    - An Engineer unit must be a quadruped with the same required ST3215 servos, even for the wheels (so at least 4 x 2 DOF for legs). It cannot capture opponents' flags or push the opponent's robot out of the arena, but it is still allowed to pick up fallen flags and remount them onto allied robots or itself. Each robot can only carry at most 1 flag, including the Engineer unit itself. An Engineer may recover any fallen flag, regardless of which team it belongs to. Do note that fallen flags may have bent poles, so may need to choose wisely which flags to attempt to recover
+    - Each robot carries 1 flag, and the robot with its flag taken continues to be active on the field. However, the robot exiting the arena is considered eliminated, meaning the robot cannot enter the arena for the rest of the game, and if the robot is carrying a flag, the flag is considered lost for the remainder of the game
+    - If the Engineer unit's arm touches an opponent's mounted flag or the arm causes an opponent's robot to topple over, it incurs a 1-minute penalty. During this penalty, the Engineer must remain in a resting stance at its current location.
+    - If the Engineer unit captures an opponent's flag, the opposing team may call for a pause. The Engineer unit is then considered eliminated, and the opponent's flag is directly recovered
+    - If the Engineer unit pushes the opponent's robot out of the arena, the opposing team may call for a pause. The Engineer unit is then considered eliminated, and the opponent's robot is directly recovered right on the edge of the arena with the same flag mount status. The criterion is if the Engineer unit is in contact with the opponent's robot when the robot exits the arena
+  * Up to 10 min game; the game ends with one team losing all flags. The team with the most flags left wins. The difference in flag count after the match can be used to apply the Swiss format
+  * A 2 m x 2 m arena [Amazon](https://www.amazon.de/Amazon-Basics-Picnic-Blanket-Waterproof/dp/B07WGHKR2S), potentially need a bigger one
+    - Free initial positioning within each team's half of the arena. Robots are placed one at a time, with a coin toss to determine which team places first
+    - Can potentially be played on different terrains
   * Perhaps allow multi-robot coordination codes
   * Perhaps allow CAD linkage between robots
 
