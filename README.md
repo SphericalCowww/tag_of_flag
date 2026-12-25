@@ -48,7 +48,7 @@ The following are flag mount examples with the cross-section showing the blind c
     - Allow strings, ropes, and springs to be non-PLA materials, but again only for connections
     - Allow insulation tapes, Kapton tapes, heat-shrink, wire wrappers, and zip ties. Other tape types are not allowed (let's skip duct tape, shall we? They are too strong)
     - No non-PLA gripping materials are allowed on the feet. Traction may only be improved through 3D-printed structures. This is to prevent excessive torque on joints during robot-to-robot contact
-    - Considering the shielding dimension, the CAD cannot be built to be taller than the mounted flag-mount on the robot; no part should be covering or overlapping with the line of sight of the flat insert. The only exception will be the moving parts of the arm. Moreover, the opponent must be able to have a complete grasp of the flag from at least one direction of the robot
+    - Considering the shielding dimension, the PLA structures cannot be built to be taller than the mounted flag-mount on the robot; no part should be covering or overlapping with the line of sight of the flat insert. The only exception will be the moving parts of the arm. Moreover, the opponent must be able to have a complete grasp of the flag from at least one direction of the robot
     - The only exception with PLA would be the photosensitive resins directly from the SO-101 suppliers, which could be relatively fragile 
   * Control software is completely unrestricted, including the operating system, software framework, gait generation, teleoperation, automation, and reinforcement learning methods
       
@@ -164,10 +164,11 @@ Watch out for interference in general, especially with Bluetooth
    * Recommend bringing a bucket of sand and a pair of long barbecue tongs in case the lithium batteries catch on fire. Preferably with a fire blanket as well; drag the robot on the blanket with the tongs if needed
    * Even if running a Raspberry Pi, please secure its access, especially when connected to a shared network. Using the smartphone's mobile hotspot may be a better option if the cellular signal is strong enough, as it provides a more isolated network environment, reduces exposure to other devices, and may help minimize network interference.
 
-## V0 Tag of Flag: Team Expansion, prospect
+## V0 Tag of Flag: Team Game
 
+  * The rules mostly follow those from the dual match
   * Each team consists of 4 units, which may include Engineer units that are permitted to have wheels:
-    - An Engineer unit must be a quadruped with the same required ST3215 servos, even for the wheels (so at least 4 x 2 DOF for legs). It cannot capture opponents' flags or push the opponent's robot out of the arena, but it is still allowed to pick up fallen flags and remount them onto allied robots or itself
+    - An Engineer unit must be a quadruped with the same required ST3215 servos, even for the wheels (so at least 4 x 2 DOF for legs). It cannot capture opponents' flags, but it is still allowed to pick up fallen flags and remount them onto allied robots or itself. It also cannot push the opponent's robot out of the arena, but it is allowed to block or displace any robot within the arena, provided the Engineer unit's arm is not in contact with the opponent's mounted flag and is not causing the opponent to topple over
     - Each robot can have at most 1 flag mount and 1 mounted flag, including Engineer units. Each robot starts with 1 mounted flag and no other flags in the arena. A robot whose flag is taken remains active on the field. However, a robot exiting the arena is considered _eliminated_: the robot cannot re-enter for the rest of the game, and any flag carried by the eliminated robot is placed back into the arena as a fallen flag, near the edge where the robot exited
     - While Engineer units are specialized to remount a fallen flag, any robots are allowed to remount if it is practical to do so. The flags are non-distinguishable, so the flags can be remounted regardless of which team it originally belongs to. Do note that fallen flags may have bent poles, so need to choose wisely which flags make sense to attempt to remount
     - Any robots are allowed to displace or carry flags by the robot's gripper or on the robot's body. As long as the flag is not in the flag mount, the flag is not considered mounted
@@ -178,8 +179,8 @@ Watch out for interference in general, especially with Bluetooth
   * A 2 m x 2 m arena [Amazon](https://www.amazon.de/Amazon-Basics-Picnic-Blanket-Waterproof/dp/B07WGHKR2S), potentially need a bigger one
     - Free initial positioning within each team's half of the arena. Robots are placed one at a time, with a coin toss to determine which team places first
     - Can potentially be played on different terrains
-  * Perhaps allow multi-robot coordination codes
-  * Perhaps allow CAD linkage between robots
+  * Multi-robot coordination codes are allowed
+  * PLA linkages between robots are not allowed
 
 ## V0 Tag of Flag: Roborush League
 
