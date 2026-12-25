@@ -174,6 +174,7 @@ Watch out for interference in general, especially with Bluetooth
     - Each robot carries a flag, and the robot with its flag taken continues to be active on the field, but the robot exiting the arena is eliminated
     - Up to 10 min game; the game ends with one team losing all flags. The team with the most flags left wins
     - Can be played on different terrains
+  * The difference in flag count after the match can be used to apply the Swiss format
   * Perhaps allow multi-robot coordination codes
   * Perhaps allow CAD linkage between robots
 
