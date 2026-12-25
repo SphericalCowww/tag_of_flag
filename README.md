@@ -161,14 +161,14 @@ Watch out for interference in general, especially with Bluetooth
 
    * The batteries should be equipped with a battery management system (BMS), check the commercial specification
    * Disabling servo stall shutdown is NOT allowed
-   * Recommend bringing a bucket of sand and a long barbecue tong in case the lithium batteries catch on fire. Preferably with a fire blanket as well; drag the robot on the blanket with the tong if needed
+   * Recommend bringing a bucket of sand and a pair of long barbecue tongs in case the lithium batteries catch on fire. Preferably with a fire blanket as well; drag the robot on the blanket with the tongs if needed
    * Even if running a Raspberry Pi, please secure its access, especially when connected to a shared network. Using the smartphone's mobile hotspot may be a better option if the cellular signal is strong enough, as it provides a more isolated network environment, reduces exposure to other devices, and may help minimize network interference.
 
 ## V0 Tag of Flag: Team Expansion, prospect
 
   * A team of 4. As an exception, each team can potentially host a single ~~Ace~~ Mechanics unit that is allowed to have wheels
     - ~~Ace must be a 4x4 DOF quadruped with the same required ST3215 servos. Yes, the wheels also have to use ST3215 to not give it too much of an advantage and also not just a cart robot~~
-    - Mechanic must be a quadruped with the same required ST3215 servos even for the wheels (so at least 4x2 DOF). It cannot capture opponents' flags, but is allowed to pick up fallen flags and remount them for ally robots. Each robot can only carry at most 1 flag, including the Mechanics
+    - Mechanic must be a quadruped with the same required ST3215 servos even for the wheels (so at least 4x2 DOF). It cannot capture opponents' flags, but it is still allowed to pick up fallen flags and remount them for ally robots. Each robot can only carry at most 1 flag, including the Mechanics
     - ~~Arena size limited to balance the Ace with~~ A 2 m x 2 m arena [Amazon](https://www.amazon.de/Amazon-Basics-Picnic-Blanket-Waterproof/dp/B07WGHKR2S)
     - Free of initial positioning on your side of the arena. Sequential placement with a coin flip to decide who goes first ~~, and the ace is placed first~~
     - Each robot carries a flag, and the robot with its flag taken continues to be active on the field, but the robot exiting the arena is eliminated
@@ -180,7 +180,7 @@ Watch out for interference in general, especially with Bluetooth
 
 ## V0 Tag of Flag: Roborush League
 
-The league plays the same flag-capturing game, but with wheeled robots. The aim is to push the budget to the 100 EUR level, but a cheaper miniature arm may be difficult. 
+The league plays the same flag-capturing game, but with wheeled robots. The aim is to push the budget to 100 EUR level, but a cheaper miniature arm may be difficult. 
 
 ## References:
 
