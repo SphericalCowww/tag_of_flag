@@ -47,7 +47,7 @@ The following are flag mount examples with the cross-section showing the blind c
     - Allow gears to be non-PLA materials, but again only for connections
     - Allow strings, ropes, and springs to be non-PLA materials, but again only for connections
     - Allow insulation tapes, Kapton tapes, heat-shrink, wire wrappers, and zip ties. Other tape types are not allowed (let's skip duct tape, shall we? They are too strong)
-    - No non-PLA gripping materials like rubber are allowed on the feet for mechanical safety. Traction may only be improved through 3D-printed structures. This is to prevent excessive torque on joints during robot-to-robot contact
+    - No non-PLA gripping materials, such as rubber or adhesives, are allowed on the feet. Traction may only be improved through 3D-printed structures. This rule is intended to prevent excessive torque on the joints during robot-to-robot contact, ensuring mechanical safety while preventing the game from becoming a traction competition
     - Considering the shielding dimension, the PLA structures cannot be built to be taller than the mounted flag-mount on the robot; no part should be covering or overlapping with the line of sight of the flat insert. The only exception will be the moving parts of the arm. Moreover, the opponent must be able to have a complete grasp of the flag from at least one direction of the robot
     - The only exception with PLA would be the photosensitive resins directly from the SO-101 suppliers, which could be relatively fragile 
   * Control software is completely unrestricted, including the operating system, software framework, gait generation, teleoperation, automation, and reinforcement learning methods
