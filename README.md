@@ -58,7 +58,7 @@ Run the robot and use the following to check if the domain is properly set (defa
 
   * Sensors such as IMU, camera, and LIDAR are all allowed up to the budget, but watch out for potential damages
   * The electronic boards must be covered by PLA protection at least from the top
-  * Let's avoid custom PCBs, shall we, as the budget is difficult to judge. The power systems/voltage converters can be custom without adding to the budget
+  * Custom PCBs for computational purposes are not permitted. Custom PCBs for power distribution, voltage conversion and power management are allowed and do not count towards the budget.
   * No wheels by default
   * No projectiles
 
