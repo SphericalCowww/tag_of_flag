@@ -4,9 +4,11 @@
 
 Proposing Tag of Flag (ToF) as a game challenge with quadrupeds carrying an arm. The goal is to capture the flag from the back of the opponent's quadruped.
 
-In developing winning strategies, this game could foster multiple engineering disciplines that benefit the robotics community. I believe this game has the potential to be **an educational experience with a spectacular competitive challenge, as well as a long-term open research platform with a worthwhile common goal.** The goal, for instance, could be to train a reinforcement learning (RL) agent to compete against human operators and learn to win at ToF. My long-term hope is for it to eventually develop into something resembling AlphaGo or AlphaStar, but with the added challenge of physical constraints.
+A key feature of ToF is that leg and arm controls are modular. Any combination of human and autonomous control is welcome: two operators controlling the legs and arm separately, one operator controlling both, a human-controlled robot with a autonomous legs or arm, or a fully autonomous robot. Even voice control through an LLM is encouraged!
 
-Here is a link to the [subreddit](https://www.reddit.com/r/TagofFlag/) that was created.
+This flexibility could allow participants with different skills and levels of experience to approach the same challenge. In developing winning strategies, this game could foster multiple engineering disciplines that benefit the robotics community. 
+
+I believe this game has the potential to be **an educational experience with a spectacular competitive challenge, as well as a long-term open research platform with a worthwhile common goal.** One possible long-term goal is to train a reinforcement learning (RL) agent to compete against human operators and learn to win at ToF. My hope is that it could eventually develop into something resembling AlphaGo or AlphaStar, but with the added challenge of sim-to-real transfer.
 
 The following rules are suggested as a starting point. The details are only intended to minimize exceptions and keep the games fun and fair.
 
@@ -16,7 +18,7 @@ The following rules are suggested as a starting point. The details are only inte
 
 ### Goal
 
-The goal is simple: 2 players each control a quadruped that starts with a flag on its back. The player wins when the opponent's flag leaves the flag-mount in any way or when the opponent exits the arena
+The goal is simple: two teams each control a quadruped, starting with a flag mounted on its back. A team wins by either removing the opponent's flag from its mount, by any means, or forcing the opponent's robot out of the arena
 
 ### Arena/flag
 
@@ -74,8 +76,6 @@ Run the robot and use the following to check if the domain is properly set (defa
   * Standard ``N = 3`` and ``M = 6``, or a 12-DOF quadruped with a 6-DOF arm such as the SO-101 follower
   * ROS 2 (Robot Operating System 2) and/or [LeRobot](https://github.com/huggingface/lerobot) are highly recommended for easier integration with existing robotics hardware and software
   * Raspberry Pi 5 running Ubuntu 24.04 and ROS 2 Jazzy as the reference platform
-  * The robots are meant to be controlled by one or two human operators with a remote controller and an SO-101 leader arm. However, complete automation is also welcome
-  * The rubber on the feet is really not necessary given the grip on the arena
 
 ### Game rules
 
