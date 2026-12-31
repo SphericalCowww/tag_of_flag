@@ -1,6 +1,6 @@
 # Tag of Flag 機甲奪旗賽
 
-<img src="https://github.com/SphericalCowww/tag_of_flag/blob/main/demo_main.png" height="400">
+<img align="right" src="https://github.com/SphericalCowww/tag_of_flag/blob/main/demo_main261231.png" height="500">
 
 Proposing Tag of Flag (ToF) as a game challenge with quadrupeds carrying an arm. The goal is to capture the flag from the back of the opponent's quadruped.
 
