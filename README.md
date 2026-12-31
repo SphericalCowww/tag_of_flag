@@ -4,9 +4,9 @@
 
 Proposing Tag of Flag (ToF) as a game challenge with quadrupeds carrying an arm. The goal is to capture the flag from the back of the opponent's quadruped.
 
-A key feature of ToF is that leg and arm controls are modular. Any combination of human and autonomous control is welcome: two operators controlling the legs and arm separately, one operator controlling both, a human-controlled robot with an autonomous arm or legs, a fully autonomous robot, or even voice control through an LLM. Switching between control modes on the fly during a match is also encouraged!
+A key feature of ToF is that leg and arm controls are modular. Any combination of human and autonomous control is welcome: two operators controlling the legs and arm separately, one operator controlling both, a human-controlled robot with an autonomous arm or legs, a fully autonomous robot, or even voice control through an LLM. There are no separate divisions based on control method, and switching between control modes on the fly during a match is also encouraged!
 
-This flexibility could allow participants with different skills and levels of experience to approach the same challenge. In developing winning strategies, this game could foster multiple engineering disciplines that benefit the robotics community. 
+This flexibility could let participants with different skills and experience levels approach the same challenge. As participants develop winning strategies, this game could foster multiple engineering disciplines that benefit the robotics community. 
 
 I believe this game has the potential to be **an educational experience with a spectacular competitive challenge, as well as a long-term open research platform with a worthwhile common goal.** One possible long-term goal is to train a reinforcement learning (RL) agent to compete against human operators and learn to win at ToF. My hope is that it could eventually develop into something resembling AlphaGo or AlphaStar, but with the added challenge of sim-to-real transfer.
 
