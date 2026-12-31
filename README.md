@@ -4,7 +4,7 @@
 
 Proposing Tag of Flag (ToF) as a game challenge with quadrupeds carrying an arm. The goal is to capture the flag from the back of the opponent's quadruped.
 
-A key feature of ToF is that leg and arm controls are modular. Any combination of human and autonomous control is welcome: two operators controlling the legs and arm separately, one operator controlling both, a human-controlled robot with a autonomous legs or arm, or a fully autonomous robot. Even voice control through an LLM is encouraged!
+A key feature of ToF is that leg and arm controls are modular. Any combination of human and autonomous control is welcome: two operators controlling the legs and arm separately, one operator controlling both, a human-controlled robot with an autonomous arm or legs, a fully autonomous robot, or even voice control through an LLM. Switching between control modes on the fly during a match is also encouraged!
 
 This flexibility could allow participants with different skills and levels of experience to approach the same challenge. In developing winning strategies, this game could foster multiple engineering disciplines that benefit the robotics community. 
 
@@ -14,11 +14,11 @@ The following rules are suggested as a starting point. The details are only inte
 
 ## V0 Rules
 
-### Arms and legs: exploring a world of strategies in this robot game. Engineer and control to win!
+### Arms and Legs: Engineer and Control to Win!
 
 ### Goal
 
-The goal is simple: two teams each control a quadruped, starting with a flag mounted on its back. A team wins by either removing the opponent's flag from its mount, by any means, or forcing the opponent's robot out of the arena
+Two teams each control a quadruped with an arm, starting with a flag mounted on its back. A team wins by either removing the opponent's flag from its mount, by any means, or forcing the opponent's robot out of the arena
 
 ### Arena/flag
 
@@ -38,6 +38,8 @@ The following are flag mount examples with the cross-section showing the blind c
 
 ### Robot requirements
 
+#### Summary: 4 legs, 1 arm, ST3215 servos, PLA, and untethered
+
   * 4x``N``-DOF quadruped with 1x``M``-DOF arm (DOF: degree of freedom) using ST-3215 servos (including the servo horns). The ``N`` and ``M`` can be any numbers, but the budget should be controlled to < 1000 EUR. See the "Budget calculation" section for details. 
     - For the arm, let's always keep the gripper: at least 1 DOF should be reserved for a gripper at the end effector of the arm. No hook or sharp structure on the arm
     - For V0, only 1 arm is allowed, so only 1 base servo is used and is daisy-chained until the gripper
@@ -49,15 +51,11 @@ The following are flag mount examples with the cross-section showing the blind c
     - Allow gears to be non-PLA materials, but again only for connections
     - Allow strings, ropes, and springs to be non-PLA materials, but again only for connections
     - Allow insulation tapes, Kapton tapes, heat-shrink, wire wrappers, and zip ties. Other tape types are not allowed (let's skip duct tape, shall we? They are too strong)
+    - Allow stickers, provided they are fully adhered to a PLA surface, with no edges or portions protruding or hanging loose
     - No non-PLA gripping materials, such as rubber or adhesives, are allowed on the feet. Traction may only be improved through 3D-printed structures. This rule is intended to prevent excessive torque on the joints during robot-to-robot contact, ensuring mechanical safety while preventing the game from becoming a traction competition
     - Considering the shielding dimension, the PLA structures cannot be built to be taller than the mounted flag-mount on the robot; no part should be covering or overlapping with the line of sight of the flat insert. The only exception will be the moving parts of the arm. Moreover, the opponent must be able to have a complete grasp of the flag from at least one direction of the robot
     - The only exception with PLA would be the photosensitive resins directly from the SO-101 suppliers, which could be relatively fragile 
   * Control software is completely unrestricted, including the operating system, software framework, gait generation, teleoperation, automation, and reinforcement learning methods
-      
-Run the robot and use the following to check if the domain is properly set (default is SUBNET, which connects all local networks):
-
-    sudo cat /proc/$(pgrep -f '/joy/joy_node' | head -n 1)/environ | tr '\0' '\n' | grep -E 'ROS_DOMAIN_ID|ROS_AUTOMATIC_DISCOVERY_RANGE'
-
   * Sensors such as IMU, camera, and LIDAR are all allowed up to the budget, but watch out for potential damages
   * The electronic boards must be covered by PLA protection at least from the top
   * Custom PCBs for computational purposes are not permitted. Custom PCBs for power distribution, voltage conversion and power management are allowed and do not count towards the budget.
@@ -75,7 +73,6 @@ Run the robot and use the following to check if the domain is properly set (defa
 
   * Standard ``N = 3`` and ``M = 6``, or a 12-DOF quadruped with a 6-DOF arm such as the SO-101 follower
   * ROS 2 (Robot Operating System 2) and/or [LeRobot](https://github.com/huggingface/lerobot) are highly recommended for easier integration with existing robotics hardware and software
-  * Raspberry Pi 5 running Ubuntu 24.04 and ROS 2 Jazzy as the reference platform
 
 ### Game rules
 
@@ -154,6 +151,7 @@ There is no budget limit for controllers, but only the following are allowed for
   * A monitor, but bring one that can be easily carried
   * No desktop computers
   * No dedicated GPUs or external GPU accelerators are allowed for computation during a game, including those installed in laptops. Integrated GPUs are allowed
+  * Can request a cardboard for LIDAR boundary detection
 
 Watch out for interference in general, especially with Bluetooth
 
@@ -188,8 +186,8 @@ The league plays the same flag-capturing game, but with wheeled robots. The aim 
 
 ## References:
 
-- CubicDoggo 07B: Homemade 12-DOF 4-Legged Robot Recipe ([GitHub](https://github.com/SphericalCowww/CubicDoggo_07B))
-- adoodevv, so101_ros2 ([GitHub](https://github.com/adoodevv/so101_ros2))
 - LeRobot, SO-101 ([HuggingFace](https://huggingface.co/docs/lerobot/en/so101))
+- CubicDoggo 14A: Homemade 12-DOF 4-Legged Robot With a SO-101 Arm Recipe ([GitHub](https://github.com/SphericalCowww/CubicDoggo_14A))
+
 
 
