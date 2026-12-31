@@ -120,7 +120,7 @@ The following are flag mount examples with the cross-section showing the blind c
 
 ### Budget calculation
 
-The PLA parts, wires and soldering materials, bolts+nuts+washers, heat set inserts, glue, bearings, linkages/spacers between bearings, gears, strings/ropes/springs, tapes, heat-shrink, wire wrappers, zip ties, and gripping material on the feet are not included in the budget consideration. Adapter devices such as voltage converters, USB hubs, and BSMs are also not to be included.
+The PLA parts, wires and soldering materials, bolts+nuts+washers, heat-set inserts, glue, bearings, linkages/spacers between bearings, gears, strings/ropes/springs, tapes, heat-shrink, wire wrappers, zip ties, and gripping material on the feet are not included in the budget consideration. Adapter devices such as voltage converters, USB hubs, and BSMs are also not to be included.
 
 The remaining items are listed below using the euro as a reference, but standardized so they are not influenced by the actual price. The maximum budget is 1000 points. The following is the list to be expanded,
 
@@ -140,8 +140,8 @@ So for CD-07B + SO-101 follower, it's ``(12*25 + 2*5) + (6*25 + 5) + 150 + 2*20 
 There is no budget limit for controllers, but only the following are allowed for controllers,
 
   * Tables and seats, placed at least 1 m away from the arena
-  * Any power sources, be it batteries, power banks, or just plugging into the wall
-  * A SO-101 leader arm, or one any other teleoperating arms
+  * Any power sources, be they batteries, power banks, or just plugging into the wall
+  * A SO-101 leader arm, or one any other teleoperating arm
   * A Raspberry Pi, or any custom handheld controllers 
   * A remote gaming controller 
   * A smartphone
@@ -177,7 +177,7 @@ Watch out for interference in general, especially with Bluetooth
   * A 2 m x 2 m arena [Amazon](https://www.amazon.de/Amazon-Basics-Picnic-Blanket-Waterproof/dp/B07WGHKR2S), potentially need a bigger one
     - Free initial positioning within each team's half of the arena. Robots are placed one at a time, with a coin toss to determine which team places first
     - Can potentially be played on different terrains
-  * Multi-robot coordination codes are allowed
+  * Multi-robot coordination code is allowed
   * PLA linkages between robots are not allowed
 
 ## V0 Tag of Flag: Roborush League
